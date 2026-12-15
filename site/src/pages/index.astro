@@ -46,19 +46,19 @@ const featureCards = [
 const supportCapabilities = [
   {
     role: "Fractional / Contract Systems Operator",
-    detail: "Dedicated senior operational lead embedded with your engineering team to manage, monitor, and maintain enterprise IRIS clusters."
+    detail: 'Dedicated senior operational lead embedded with your engineering team to manage, monitor, and maintain enterprise IrisClusters. The "Wolf" of Site Reliability Engineering for InterSystems IRIS.'
   },
   {
     role: "InterSystems® Kubernetes Operator",
-    detail: "Modernizing <strong>legacy</strong> workloads into automated, scalable Kubernetes technologies with GitOps, CI/CD and Cloud Native tooling, or the reverse."
+    detail: "Modernizing <strong>legacy</strong> workloads into automated, scalable Kubernetes technologies with GitOps, CI/CD and Cloud Native tooling, or the reverse. Deployment your way, at impossible speeds."
   },
   {
     role: "Emergency Performance & Diagnostic Triage",
-    detail: "Deep-dive pButtons health audits to resolve locking deadlocks, buffer thrashing, and high-concurrency database stalls."
+    detail: "Deep-dive ^pButtons health audits to resolve locking deadlocks, buffer thrashing, and high-concurrency database stalls and cpu waits. eBPF tracing, Kubernetes Resource Management and cpf directives to put your compute investment to work."
   },
   {
-    role: "Zero-Downtime Migration & Cutover Lead",
-    detail: "End-to-end execution of platform upgrades from Caché/Ensemble to IRIS for Health without skipping a global."
+    role: "Migration & Cutover Lead",
+    detail: "End-to-end execution of platform upgrades from Caché/Ensemble to IRIS for Health, VM-to-container migrations, and Health Connect Cloud transitions&mdash;without skipping a global."
   }
 ];
 ---
@@ -87,10 +87,10 @@ const supportCapabilities = [
                 <span class="badge badge-neutral text-xs font-medium">Large-Scale Deployments</span>
               </div>
               <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-base-content">
-                Supporting &amp; Operating Large-Scale InterSystems IRIS
+                Supporting &amp; Operating Large-Scale InterSystems&reg; IRIS
               </h1>
               <p class="text-xs sm:text-sm text-base-content/70">
-                Specialized contract engineering and operational leadership for mission-critical InterSystems IRIS, HealthShare, and cloud-native Kubernetes workloads. Delivering high-availability mirroring, deep-dive performance diagnostics, and zero-downtime legacy modernizations.
+                Specialized contract engineering and operational leadership for mission-critical InterSystems&reg; IRIS, HealthShare, and cloud-native Kubernetes workloads. Delivering high-availability mirroring, deep-dive performance diagnostics, and legacy modernizations.
               </p>
             </div>
             <a 
@@ -189,7 +189,7 @@ const supportCapabilities = [
               Named Technical Interoperability Engineer
             </h2>
             <p class="text-xs sm:text-sm text-base-content/70 leading-relaxed">
-              For over 15 years, I've been lucky to build with InterSystems&reg; technologies alongside remarkably talented people, shape the partner ecosystem, and learn what real customer obsession looks like in world-class operations. That experience trained me to tackle tough workloads&mdash;and I'd love to help move yours forward.
+              For 12 years now, I've been lucky to build with InterSystems&reg; technologies alongside remarkably talented people, shape the partner ecosystem, and learn what real customer obsession looks like in world-class operations. That experience trained me to tackle tough workloads&mdash;and I'd love to help move yours forward.
             </p>
           </div>
         </div>
@@ -201,7 +201,10 @@ const supportCapabilities = [
     <div class="card mb-6 border border-transparent dark:border-white/10 shadow-sm transition-all duration-300 hover:shadow-md bg-gradient-to-r from-[#FFE5E5] via-[#FFF0E5] to-[#FFF9E5] dark:from-[#2d1215] dark:via-[#1e1319] dark:to-[#171522]">
       <div class="card-body flex-col sm:flex-row items-center justify-between gap-4 p-5">
         <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left w-full sm:w-auto">
-          <h2 class="card-title text-base font-bold m-0 text-black dark:text-white">Analytics on FHIR&reg; with BigQuery</h2>
+          <div class="flex items-center gap-2.5">
+            <img src="/fhir.png" alt="HL7 FHIR" class="h-7 w-auto shrink-0 object-contain" />
+            <h2 class="card-title text-base font-bold m-0 text-black dark:text-white">Analytics on FHIR&reg; with BigQuery</h2>
+          </div>
           <div class="flex flex-wrap justify-center sm:justify-start gap-1.5">
             <span class="badge badge-sm font-medium bg-white/60 dark:bg-white/10 px-2.5 py-3 whitespace-nowrap border-black/10 dark:border-white/20 text-black/80 dark:text-white/90">Google Cloud</span>
             <span class="badge badge-sm font-medium bg-white/60 dark:bg-white/10 px-2.5 py-3 whitespace-nowrap border-black/10 dark:border-white/20 text-black/80 dark:text-white/90">BigQuery</span>
@@ -214,7 +217,15 @@ const supportCapabilities = [
     </div>
 
     <!-- Secondary information becomes a grid of 3 cards styled like the checklist. -->
-    <section class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="relative">
+      <div
+        id="workloads-stamp"
+        aria-hidden="true"
+        class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[92%] max-w-4xl -rotate-1 rounded-md bg-transparent px-6 py-2.5 text-center text-base sm:text-xl md:text-2xl font-extrabold uppercase tracking-widest text-primary dark:text-[#38a3f5]"
+      >
+        My Workloads of Capability
+      </div>
+      <section class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {featureCards.map((card) => (
         <div 
           class:list={[
@@ -284,7 +295,8 @@ const supportCapabilities = [
           <img src={card.image || "https://placehold.co/100x300"} alt="" class:list={["absolute bottom-0.5 right-0.5 w-auto pointer-events-none", card.image ? "opacity-100" : "opacity-10", card.title === "PID^TOO||" ? "h-40" : "h-32"]} />
         </div>
       ))}
-    </section>
+      </section>
+    </div>
   </Container>
 </Layout>
 
@@ -362,6 +374,17 @@ const supportCapabilities = [
       pivots: [
         { x: 45, y: 20 },
         { x: 45, y: -20 },
+      ],
+      labelText: "1 FTE",
+    },
+    {
+      source: "#notes-stamp",
+      destination: "#view-all-blogs-btn",
+      sourcePosition: "middleRight",
+      destinationPosition: "middleRight",
+      pivots: [
+        { x: 75, y: -20 },
+        { x: 75, y: 20 },
       ],
     },
   ];
@@ -491,15 +514,17 @@ const supportCapabilities = [
     return label;
   }
 
-  function renderNotesStampBorder() {
-    const stamp = document.getElementById("notes-stamp");
-    if (!stamp) return;
-    attachSquigglyBorder(stamp, getArrowColor());
+  function renderStampBorders() {
+    const color = getArrowColor();
+    ["notes-stamp", "workloads-stamp"].forEach((id) => {
+      const stamp = document.getElementById(id);
+      if (stamp) attachSquigglyBorder(stamp, color);
+    });
   }
 
   function renderBadgeArrows() {
     clearBadgeArrows();
-    renderNotesStampBorder();
+    renderStampBorders();
     if (window.innerWidth < 1024) return;
 
     const color = getArrowColor();
@@ -575,9 +600,11 @@ const supportCapabilities = [
           });
         }
       });
-      const stampSvg = document.querySelector("#notes-stamp [data-squiggly-border]");
-      stampSvg?.querySelectorAll("path").forEach((p) => {
-        p.setAttribute("stroke", color);
+      ["notes-stamp", "workloads-stamp"].forEach((id) => {
+        const stampSvg = document.querySelector(`#${id} [data-squiggly-border]`);
+        stampSvg?.querySelectorAll("path").forEach((p) => {
+          p.setAttribute("stroke", color);
+        });
       });
     });
 
