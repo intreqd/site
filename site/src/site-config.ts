@@ -32,4 +32,8 @@ export const nav = [
     text: "Blog",
     url: "/blog",
   },
+  {
+    text: "Sidecars",
+    url: "/sidecars",
+  },
 ];
